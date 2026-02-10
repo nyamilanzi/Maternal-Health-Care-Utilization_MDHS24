@@ -1,0 +1,8 @@
+Criterion,GMM,HDBSCAN
+Number of clusters,10,10
+Silhouette score,0.363,0.559
+Noise/outlier handling,No (all points assigned),Yes (1572 points)
+Cluster shape flexibility,Spherical/elliptical,Arbitrary shapes
+Interpretability,High (probabilistic),Moderate
+Stability,Moderate,High
+External validation (significant associations),4/5,5/5

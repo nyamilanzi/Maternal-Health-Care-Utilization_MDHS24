@@ -1,0 +1,4 @@
+Cluster,N,Percentage,wealth_quintile_Middle,wealth_quintile_Richer,wealth_quintile_Poorer,wealth_quintile_Poorest,education_level_Primary,education_level_Secondary,education_level_No education,education_level_Higher,residence_Urban,residence_Rural,region_2,region_1,region_0,age_mean,age_std,parity_mean,parity_std
+0,2924,42.09617045781745,26.6%,26.4%,23.8%,23.2%,65.7%,25.8%,6.8%,1.7%,81.8%,18.2%,43.0%,35.1%,22.0%,26.89808481532148,7.083916851521953,2.753761969904241,1.8644364759024894
+1,3262,46.96228044917938,23.8%,31.8%,22.5%,21.9%,63.4%,27.3%,5.3%,4.1%,79.4%,20.6%,46.1%,33.7%,20.2%,26.763028816676886,6.755324799585637,2.5889025137952175,1.782544951592049
+2,760,10.941549093003168,24.7%,19.0%,24.5%,31.8%,72.2%,19.5%,7.4%,0.9%,87.5%,12.5%,55.5%,28.6%,15.9%,27.16578947368421,7.103146561596126,2.8697368421052634,1.886120146231146

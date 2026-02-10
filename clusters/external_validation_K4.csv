@@ -1,0 +1,7 @@
+Variable,Type,Test,Statistic,P_value,Effect_size,Effect_size_label
+wealth_quintile,Categorical,Chi-square,66.41097150855069,7.66303239394411e-11,0.06551801387487154,Cramér's V
+education_level,Categorical,Chi-square,107.80707870773541,4.107605174498821e-19,0.07192760871772834,Cramér's V
+residence,Categorical,Chi-square,76.37342426566715,1.8395500147406196e-16,0.10485852442593134,Cramér's V
+region,Categorical,Chi-square,50.54517326649405,3.654765206472058e-09,0.060319461744907564,Cramér's V
+age,Continuous,Kruskal-Wallis,2.434273079368887,0.4872865884628802,0.0,Eta-squared (approx)
+parity,Continuous,Kruskal-Wallis,38.76710713096478,1.9444627507575977e-08,0.005152277028372915,Eta-squared (approx)
